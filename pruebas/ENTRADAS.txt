@@ -1,0 +1,1 @@
+id=11 | producto=cosa | cantidad=80000 | id=12 | producto=cosa2 | cantidad=8000000 | id=13 | producto=Soy un producto | cantidad=10000 | 
